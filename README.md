@@ -68,23 +68,3 @@ For each problem, the focus is on:
 
 ---
 
-## 📂 Repository Structure
-
-```text
-Design-and-Analysis-of-Algorithm/
-│
-├── Assignment-1/
-│   ├── BinarySearch.java
-│   ├── SearchInsertPosition.java
-│   ├── Search2DMatrix.java
-│   ├── SearchRotatedSortedArray.java
-│   └── FindPeakElement.java
-│
-├── Assignment-2/
-│   ├── MergeSortedArray.java
-│   ├── SortAnArray.java
-│   ├── KthLargestElement.java
-│   ├── MaximumSubarray.java
-│   └── MedianOfTwoSortedArrays.java
-│
-└── README.md
