@@ -1,4 +1,4 @@
-public class Main {
+public class srch_inrtated_mat {
 
     public static int search(int[] nums, int target) {
 
