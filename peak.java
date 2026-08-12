@@ -1,4 +1,4 @@
-public class Main {
+public class peak {
 
     public static int findPeakElement(int[] nums) {
 
